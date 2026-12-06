@@ -11,10 +11,10 @@ You learn by doing two things every week:
 
 | Folder | What is in it |
 |---|---|
-| [`modules/`](modules/) | 13 craft modules: concepts, films to study, drills, an assignment |
-| [`genre-labs/`](genre-labs/) | Horror, sci-fi and drama, each taken apart element by element using specific films |
-| [`resources/`](resources/) | [Master watchlist](resources/watchlist.md), [gear by budget](resources/gear-by-budget.md), [books and channels](resources/further-learning.md) |
-| [`resources/templates/`](resources/templates/) | Dissection worksheet, shot list, script template, shoot-day and release checklists |
+| [`modules/`](modules/README.md) | 13 craft modules: concepts, films to study, drills, an assignment |
+| [`genre-labs/`](genre-labs/README.md) | Horror, sci-fi and drama, each taken apart element by element using specific films |
+| [`resources/`](resources/README.md) | [Master watchlist](resources/watchlist.md), [gear by budget](resources/gear-by-budget.md), [books and channels](resources/further-learning.md) |
+| [`resources/templates/`](resources/templates/README.md) | Dissection worksheet, shot list, script template, shoot-day and release checklists |
 
 ## The four films you will make
 
