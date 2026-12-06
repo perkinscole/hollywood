@@ -1,0 +1,12 @@
+title: Hollywood at Home
+description: A 12-week course in writing, directing, shooting and editing short films for YouTube
+theme: jekyll-theme-cayman
+markdown: kramdown
+kramdown:
+  input: GFM
+plugins:
+  - jekyll-relative-links
+  - jekyll-readme-index
+relative_links:
+  enabled: true
+  collections: false
